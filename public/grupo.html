@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrar Grupo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <header class="header">
+      <h1 class="title">Registrar Grupo</h1>
+      <p class="subtitle">Selecciona carrera, turno y grado para registrar el grupo.</p>
+    </header>
+
+    <section class="card">
+      <form class="form">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="carrera">Carrera</label>
+            <select id="carrera">
+              <option value="">Selecciona una carrera</option>
+              <option>Ingeniería en Sistemas</option>
+              <option>Turismo</option>
+              <option>Administración</option>
+              <option>Contabilidad</option>
+              <option>Gastronomía</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row two">
+          <div class="form-group">
+            <label for="turno">Turno</label>
+            <select id="turno">
+              <option value="">Selecciona turno</option>
+              <option>Matutino</option>
+              <option>Vespertino</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="grado">Grado</label>
+            <select id="grado">
+              <option value="">Selecciona grado</option>
+              <option>1°</option>
+              <option>2°</option>
+              <option>3°</option>
+              <option>4°</option>
+              <option>5°</option>
+              <option>6°</option>
+              <option>7°</option>
+              <option>8°</option>
+              <option>9°</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="grupo">Grupo</label>
+            <input id="grupo" type="text" value="ISC101-V" disabled>
+            <small class="hint">Este campo se genera automáticamente.</small>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">Guardar Grupo</button>
+          <button type="reset" class="btn ghost">Limpiar</button>
+        </div>
+
+      </form>
+    </section>
+
+    <footer class="footer">
+      <a class="btn" href="index.html">⬅ Volver</a>
+    </footer>
+  </div>
+
+</body>
+</html>
