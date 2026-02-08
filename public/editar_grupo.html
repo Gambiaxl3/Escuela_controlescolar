@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editar Grupo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Editar Grupo</h1>
+    <p class="subtitle">Modifica carrera, turno y grado</p>
+
+    <section class="card">
+      <form class="form" id="formEditarGrupo">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="carrera">Carrera</label>
+            <select id="carrera" required>
+              <option value="">Selecciona una carrera</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row two">
+          <div class="form-group">
+            <label for="turno">Turno</label>
+            <select id="turno" required>
+              <option value="">Selecciona turno</option>
+              <option value="Matutino">Matutino</option>
+              <option value="Vespertino">Vespertino</option>
+              <option value="Mixto">Mixto</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="grado">Grado</label>
+            <select id="grado" required>
+              <option value="">Selecciona grado</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="grupo">Grupo (se recalcula)</label>
+            <input id="grupo" type="text" disabled />
+            <small class="hint">Se genera automáticamente al guardar.</small>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">Guardar Cambios</button>
+          <a class="btn ghost" href="grupos.html">Cancelar</a>
+        </div>
+
+      </form>
+    </section>
+
+    <a class="btn" href="grupos.html">Volver</a>
+  </div>
+
+  <script src="editar_grupo.js"></script>
+</body>
+</html>

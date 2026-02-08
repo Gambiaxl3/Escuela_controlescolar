@@ -14,17 +14,23 @@
       <p class="subtitle">Administración de carreras</p>
     </header>
 
+    <!-- REGISTRAR CARRERA -->
     <section class="card">
-      <form class="form">
+      <form class="form" id="formCarrera">
         <div class="form-row two">
           <div class="form-group">
             <label for="carrera">Carrera</label>
-            <input id="carrera" type="text" placeholder="Ej. Sistemas" />
+            <input
+              id="carrera"
+              type="text"
+              placeholder="Ej. Ingeniería en Sistemas"
+              required
+            />
           </div>
 
           <div class="form-group">
             <label>&nbsp;</label>
-            <button type="button" class="btn primary">Registrar</button>
+            <button type="submit" class="btn primary">Registrar</button>
           </div>
         </div>
       </form>
@@ -36,39 +42,13 @@
           <tr>
             <th>Carrera</th>
             <th>Eliminar</th>
-            <th>Activar</th>
+            <th>Activa</th>
           </tr>
         </thead>
 
-        <tbody>
+        <tbody id="tablaCarreras">
           <tr>
-            <td>Sistemas</td>
-            <td>
-              <button type="button" class="btn-accion" title="Eliminar">✖</button>
-            </td>
-            <td>
-              <input type="checkbox" checked />
-            </td>
-          </tr>
-
-          <tr>
-            <td>Psicología</td>
-            <td>
-              <button type="button" class="btn-accion" title="Eliminar">✖</button>
-            </td>
-            <td>
-              <input type="checkbox" />
-            </td>
-          </tr>
-
-          <tr>
-            <td>Pedagogía</td>
-            <td>
-              <button type="button" class="btn-accion" title="Eliminar">✖</button>
-            </td>
-            <td>
-              <input type="checkbox" />
-            </td>
+            <td colspan="3">Cargando carreras...</td>
           </tr>
         </tbody>
       </table>
@@ -77,5 +57,6 @@
     <a class="btn" href="index.html">Volver</a>
   </div>
 
+  <script src="carreras.js"></script>
 </body>
 </html>

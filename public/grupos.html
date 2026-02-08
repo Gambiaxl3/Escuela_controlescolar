@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grupos Registrados</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Grupos Registrados</h1>
+    <p class="subtitle">Listado de grupos en la base de datos</p>
+
+    <table class="tabla">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Carrera</th>
+          <th>Turno</th>
+          <th>Grado</th>
+          <th>Grupo</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+
+      <tbody id="tablaGrupos">
+        <tr>
+          <td colspan="6">Cargando grupos...</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <a class="btn" href="index.html">Volver</a>
+  </div>
+
+  <script src="grupos.js"></script>
+</body>
+</html>

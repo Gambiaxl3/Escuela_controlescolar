@@ -90,8 +90,6 @@ body{
 }
 
 
-/* ===== Mejoras para formularios (Alumno / Grupo) ===== */
-
 .header{
   text-align: left;
   margin-bottom: 12px;
@@ -198,7 +196,6 @@ body{
   margin-top: 8px;
 }
 
-/* Responsive para que no se rompa en pantallas pequeñas */
 @media (max-width: 420px){
   .container{
     width: 92vw;

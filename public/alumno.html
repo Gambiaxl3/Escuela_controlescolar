@@ -2,65 +2,36 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Registrar Alumno</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <div class="container">
-    <header class="header">
-      <h1 class="title">Registrar Alumno</h1>
-      <p class="subtitle">Completa los datos y guarda el registro.</p>
-    </header>
+    <h1 class="title">Registrar Alumno</h1>
 
-    <section class="card">
-      <form class="form">
+    <form id="formAlumno">
 
-        <div class="form-row">
-          <div class="form-group">
-            <label for="nombre">Nombre</label>
-            <input id="nombre" type="text" placeholder="Ej. Juan" autocomplete="off">
-          </div>
-        </div>
+      <label>Nombre</label>
+      <input type="text" id="nombre" required>
 
-        <div class="form-row two">
-          <div class="form-group">
-            <label for="ap">Apellido Paterno</label>
-            <input id="ap" type="text" placeholder="Ej. Pérez" autocomplete="off">
-          </div>
+      <label>Apellido Paterno</label>
+      <input type="text" id="apellido_paterno" required>
 
-          <div class="form-group">
-            <label for="am">Apellido Materno</label>
-            <input id="am" type="text" placeholder="Ej. Hernández" autocomplete="off">
-          </div>
-        </div>
+      <label>Apellido Materno</label>
+      <input type="text" id="apellido_materno">
 
-        <div class="form-row">
-          <div class="form-group">
-            <label for="grupo">Grupo</label>
-            <select id="grupo">
-              <option value="">Selecciona un grupo</option>
-              <option>ISC101-V</option>
-              <option>ISC201-M</option>
-              <option>TUR101-M</option>
-            </select>
-            <small class="hint">Elige el grupo al que pertenece el alumno.</small>
-          </div>
-        </div>
+      <label>Grupo</label>
+      <select id="grupo" required>
+        <option value="">Selecciona un grupo</option>
+      </select>
 
-        <div class="actions">
-          <button type="submit" class="btn primary">Guardar Alumno</button>
-          <button type="reset" class="btn ghost">Limpiar</button>
-        </div>
+      <button type="submit" class="btn">Guardar Alumno</button>
+    </form>
 
-      </form>
-    </section>
-
-    <footer class="footer">
-      <a class="btn" href="index.html">⬅ Volver</a>
-    </footer>
+    <a class="btn" href="index.html">Volver</a>
   </div>
 
+  <script src="alumno.js"></script>
 </body>
 </html>
