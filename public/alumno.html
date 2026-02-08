@@ -1,35 +1,54 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Registrar Alumno</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
   <div class="container">
-    <h1 class="title">Registrar Alumno</h1>
+    <header class="header">
+      <h1 class="title">Registrar Alumno</h1>
+      <p class="subtitle">Captura los datos y guarda el registro</p>
+    </header>
 
-    <form id="formAlumno">
+    <section class="card">
+      <form class="form" id="formAlumno">
 
-      <label>Nombre</label>
-      <input type="text" id="nombre" required>
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" placeholder="Ej. Juan" required>
+        </div>
 
-      <label>Apellido Paterno</label>
-      <input type="text" id="apellido_paterno" required>
+        <div class="form-row two">
+          <div class="form-group">
+            <label for="apellido_paterno">Apellido Paterno</label>
+            <input type="text" id="apellido_paterno" placeholder="Ej. Pérez" required>
+          </div>
 
-      <label>Apellido Materno</label>
-      <input type="text" id="apellido_materno">
+          <div class="form-group">
+            <label for="apellido_materno">Apellido Materno</label>
+            <input type="text" id="apellido_materno" placeholder="Ej. Hernández">
+          </div>
+        </div>
 
-      <label>Grupo</label>
-      <select id="grupo" required>
-        <option value="">Selecciona un grupo</option>
-      </select>
+        <div class="form-group">
+          <label for="grupo">Grupo</label>
+          <select id="grupo" required>
+            <option value="">Selecciona un grupo</option>
+          </select>
+          <small class="hint">Elige el grupo al que pertenecerá el alumno.</small>
+        </div>
 
-      <button type="submit" class="btn">Guardar Alumno</button>
-    </form>
+        <div class="actions">
+          <button type="submit" class="btn primary">Guardar Alumno</button>
+          <a class="btn ghost" href="index.html">Volver</a>
+        </div>
 
-    <a class="btn" href="index.html">Volver</a>
+      </form>
+    </section>
   </div>
 
   <script src="alumno.js"></script>
